@@ -1,0 +1,21 @@
+<html>
+<head>
+<title>JavaScript Event Handling</title>
+<script>
+function dis() {
+   document.getElementById("x").style.display = "block";
+}
+function hid() {
+     document.getElementById("x").style.display="none";
+}
+</script>
+</head>
+<body>
+<p onmouseover="dis()" onmouseout="hid()">This program is related to MCA</p>
+<div id="x" style="display: none;">
+<h4>This image comes up when we move mouse over the above text</h4>
+<br>
+<img src="image2.png" width="300" height="300">
+</div>
+</body>
+</html>
